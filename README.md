@@ -1,2 +1,5 @@
-# codeaibc-rehmankhalilullah1-courier-service-software
-Courier-Service-Software by Rehman Khalilullah
+# Courier-Service-Software
+
+Built by **Rehman Khalilullah** with CodeAIBC Studio.
+
+Live website: https://codeaibc.commandercity.org/rehmankhalilullah1/courier-service-software/
